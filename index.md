@@ -96,11 +96,13 @@ Saints Studio podrá actualizar esta Política de Privacidad cuando se incorpore
 
 La versión vigente estará disponible en esta misma dirección.
 
-10. Contacto
+## 10. Contacto
 
-Desarrollador: Saints Studio
-Aplicación: Bitácora
-Correo electrónico: saintsstudio.ok@gmail.com
-**Desarrollador:** Saints Studio  
-**Aplicación:** Bitácora  
-**Correo electrónico:** [REEMPLAZAR POR EL CORREO OFICIAL]
+**Desarrollador:** Saints Studio
+
+**Aplicación:** Bitácora
+
+**Correo electrónico:** saintsstudio.ok@gmail.com
+**Aplicación:** Bitácora
+
+**Correo electrónico:** saintsstudio.ok@gmail.com
